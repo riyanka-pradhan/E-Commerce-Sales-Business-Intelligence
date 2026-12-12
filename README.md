@@ -40,11 +40,13 @@ Analyses cancellation, return and affected-order rates across product categories
 - Books recorded the highest category-level cancellation rate.
 
 ## Business Recommendations
-- Investigate product-level return patterns in Home Appliances.
-- Examine stock availability and fulfilment processes behind Books cancellations.
+- Investigate product-level return patterns in Home Appliances to identify potential quality or customer-experience issues.
+- Examine stock availability, order confirmation and fulfilment processes behind Books cancellations.
 - Monitor revenue exposure in high-revenue categories, particularly Electronics.
-- Review regional and discount-related order-risk patterns.
-- Track realised and affected revenue alongside total revenue.
+- Review regional and discount-related order-risk patterns before making operational or promotional decisions.
+- Track realised revenue and revenue affected by cancellations and returns alongside total revenue.
+- Incorporate product cost, shipping expenses, discount costs and return-handling expenses to enable future profitability and margin analysis.
+- Analyse cancellation and return reasons to identify opportunities for improving order fulfilment and customer experience.
 
 ## Project Deliverables
 - Prepared e-commerce dataset
